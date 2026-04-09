@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Redirect login.cgk to login_cgk method
+RewriteRule ^auth/login\.cgk$ auth/login_cgk [L]
+
+# Standard CodeIgniter routing
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]
